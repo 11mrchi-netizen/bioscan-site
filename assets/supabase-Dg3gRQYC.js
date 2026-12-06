@@ -1,1 +1,0 @@
-import{n as e}from"./rolldown-runtime-BLXQ4ufn.js";import{t}from"./supabase-CvFWsudI.js";var n=e({supabase:()=>r}),r=t(`https://ugfrglbcoivkprjqvjzz.supabase.co`,`sb_publishable_GyandyvuVbF0RxZLnugz4A_GlNIstPc`);export{n,r as t};
