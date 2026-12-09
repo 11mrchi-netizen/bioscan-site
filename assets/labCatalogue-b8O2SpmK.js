@@ -1,1 +1,0 @@
-var e=e=>e.trim().toLowerCase().replace(/\s+/g,` `);function t(t){let n=new Map;for(let r of t)for(let t of r.aliases)n.set(e(t),r);for(let r of t)n.set(e(r.name),r);return n}function n(t,n){return n.get(e(t))??null}var r={key:`other`,label:`Other`,sort_order:999};function i(e,t){return e!==null&&t.find(t=>t.key===e)||r}export{n as i,i as n,t as r,r as t};
